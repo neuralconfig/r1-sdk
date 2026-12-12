@@ -1,6 +1,6 @@
 # Non-Spec Endpoints
 
-SDK methods that call endpoints **not present** in the current OpenAPI spec (`openapi-specs/RUCKUS_One_Consolidated_API_03_11_2026.json`). These may work against the live API but aren't in the published specification.
+SDK methods that call endpoints **not present** in the RUCKUS One consolidated OpenAPI specification (03/11/2026 version, available from RUCKUS). These may work against the live API but aren't in the published specification.
 
 | SDK Method | HTTP | Endpoint |
 |------------|------|----------|
