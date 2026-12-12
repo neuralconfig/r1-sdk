@@ -48,5 +48,6 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
-# OpenAPI spec archives (JSON is committed in openapi-specs/)
+# OpenAPI spec files and archives are not redistributed; download them from RUCKUS
+openapi-specs/
 *.zip
